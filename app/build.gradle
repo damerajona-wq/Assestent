@@ -1,18 +1,15 @@
-pluginManagement {
-    repositories {
-        google()
-        mavenCentral()
-        gradlePluginPortal()
-    }
+plugins {
+    id 'com.android.application' version '8.1.0'
 }
 
-dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
-    repositories {
-        google()
-        mavenCentral()
+android {
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.assistant"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
     }
 }
-
-rootProject.name = "Assestent"
-include ':app'
