@@ -1,14 +1,18 @@
-id 'com.android.application'
-}
-
-android {
-    compileSdk 34
-
-    defaultConfig {
-        applicationId "com.example.assistant"
-        minSdk 24
-        targetSdk 34
-        versionCode 1
-        versionName "1.0"
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
     }
 }
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "Assestent"
+include ':app'
